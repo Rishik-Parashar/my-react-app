@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.UserNavbar{
+    height: 100px;
+    width: 100%;
+    background: rgb(138, 189, 200);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.UserNavbar a{
+    text-decoration: none;
+    font-family: cursive;
+    color: black;
+    margin: 0px 30px;
+
+}
+.UserNavbar span{
+    font-family: sans-serif;
+    color: whitesmoke;
+}

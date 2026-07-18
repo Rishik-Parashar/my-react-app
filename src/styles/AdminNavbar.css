@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.AdminNavbar{
+    height: 100px;
+    width: 100%;
+    background: rgb(21, 51, 243);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.AdminNavbar a{
+    text-decoration: none;
+    font-family: cursive;
+    color: black;
+    margin: 0px 30px;
+
+}
+.AdminNavbar span{
+    font-family: sans-serif;
+    color: whitesmoke;
+}

@@ -1,0 +1,17 @@
+
+.wholepage{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;  
+  background-color:black;
+}
+.text h1{
+  font-weight: 500;
+  color: white;
+}
+.text h2{
+  color: whitesmoke;
+}

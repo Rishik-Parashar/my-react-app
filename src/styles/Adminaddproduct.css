@@ -1,0 +1,22 @@
+.additem{
+    height: 100v;
+    width: 100v;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    font-family: cursive;
+}
+.additem label{
+    margin: 10px 20px;
+
+}
+.additem form{
+    margin: 10px 20px;
+    background-color: rgb(107, 126, 231);
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.additem button{
+    transform: translate(200px);
+}

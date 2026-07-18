@@ -1,0 +1,16 @@
+.Content{
+    /* display: flex; */
+    font-family: sans-serif;
+    color: rgb(103, 175, 190);
+}
+.Content h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    margin: 10px;
+}
+.Content h3{
+    margin: 50px 50px;
+    
+}

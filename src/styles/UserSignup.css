@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.UserSignupbody{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    background: url(https://i.pinimg.com/originals/00/ca/36/00ca360a24ca805c9b3828817103a5bd.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.UserSignup{
+    /* display: flex; */
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 30px;
+    height: 480px;
+    width: 500px; 
+    border: 1px solid rgba(24, 23, 23, 0.525) ;
+    backdrop-filter: blur(2px);
+    background-color:transparent;
+    font-family: cursive;
+    color: white;
+    margin: 0px 100px;
+    
+}
+.UserSignup h1{
+    position: relative;
+    left: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    margin-bottom:20px ;
+    text-decoration: underline;
+}
+.UserSignup form{
+display: grid;
+justify-content:center;
+align-items: center;
+height: 100px;
+width: 400px;
+background-color: transparent;
+color: white;
+font-family: sans-serif;
+font-size: 20px;
+border: none;
+font-weight: 500px;
+}
+.UserSignup button{
+    height: 30px;
+    width: 200px;
+    border-radius: 30px;
+    background-color: transparent;
+    backdrop-filter: blur(20px);
+    margin-left: 20px;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.525) ;
+    cursor: inherit;
+    margin: 10px;
+    position: relative;
+    left: 60px;
+}
+.UserSignup input{
+    height: 30px;
+    width: 80%;
+    outline: none;
+    border: 1 solid rgba(255, 255, 255, 0.525);
+    background:rgba(0, 0, 0, 0.518) ;
+    color: white;
+    border-radius: 5px;
+}

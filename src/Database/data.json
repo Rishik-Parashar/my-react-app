@@ -1,0 +1,123 @@
+{
+  "ADMIN": [
+    {
+      "id": "f64b",
+      "name": "Rishik",
+      "email": "rishikparashar7317@gmail.com",
+      "password": "0000",
+      "phone": "9174403040",
+      "profile": "https://wallpapercave.com/wp/wp2508287.jpg"
+    }
+  ],
+  "USER": [
+    {
+      "id": "40f6",
+      "name": "rishik",
+      "email": "rishikparashar7317@gmail.com",
+      "password": "0000",
+      "phone": "9174403040",
+      "profile": "http://localhost:1212/ADMIN"
+    }
+  ],
+  "PRODUCT": [
+    {
+      "name": "Biryani",
+      "category": "Rice",
+      "resturant": "rotisabzi.com",
+      "price": "200",
+      "quantity": "4",
+      "description": "anything",
+      "rating": "4",
+      "thumbnail": "https://www.thespruceeats.com/thmb/SalyKjzBU-K1Bv-FTFWnbd6ckjY=/2121x1414/filters:fill(auto,1)/GettyImages-639704020-5c4a63ecc9e77c00017bfebf.jpg",
+      "id": "c2aa"
+    },
+    {
+      "id": "0c25",
+      "category": "Bread",
+      "resturant": "little-Twists",
+      "name": "kulcha",
+      "price": "45",
+      "rating": "4",
+      "quantity": "2",
+      "description": "bla bla",
+      "thumbnail": "https://th.bing.com/th/id/OIP.BxgmoPyQrcbQR5K4TWYBMAAAAA?rs=1&pid=ImgDetMain"
+    },
+    {
+      "id": "798a",
+      "category": "Startus",
+      "resturant": "Punjabi-Swag",
+      "name": "Paneer-Chilly",
+      "price": "230",
+      "rating": "4.5",
+      "quantity": "2",
+      "description": "paneer chilly",
+      "thumbnail": "https://i1.wp.com/yourfoodfantasy.com/wp-content/uploads/2016/02/Chilli-Paneer-Recipe-Your-Food-Fantasy-4.jpg?fit=2896%2C1944&ssl=1"
+    },
+    {
+      "id": "567f",
+      "category": "Main-Course",
+      "resturant": "Namaste",
+      "name": "Paneer-Butter-Masala",
+      "price": "300",
+      "rating": "4",
+      "quantity": "1",
+      "description": "paneer-butter-masala",
+      "thumbnail": "https://www.vegrecipesofindia.com/wp-content/uploads/2020/01/paneer-butter-masala-1.jpg"
+    },
+    {
+      "id": "a88d",
+      "category": "Snacks",
+      "resturant": "Brew-Up",
+      "name": "Chole Bhature",
+      "price": "150",
+      "rating": "3.5",
+      "quantity": "1",
+      "description": "chole bhature",
+      "thumbnail": "https://th.bing.com/th/id/OIP.pUmQnkIngDk7X1QkX7FycwHaEK?rs=1&pid=ImgDetMain"
+    },
+    {
+      "id": "e03b",
+      "category": "Deserts",
+      "resturant": "Cake-N-Bake",
+      "name": "Cheese-Cake",
+      "price": "900",
+      "rating": "5",
+      "quantity": "1",
+      "description": "cheese-cake",
+      "thumbnail": "https://www.tasteofhome.com/wp-content/uploads/2018/01/Triple-Berry-No-Bake-Cheesecake_EXPS_TOHcom19_138951_B01_30_6b.jpg?w=1200"
+    },
+    {
+      "id": "6a9e",
+      "category": "Bevrages",
+      "resturant": "FreshShakes",
+      "name": "watermelon-juice",
+      "price": "50",
+      "rating": "5",
+      "quantity": "1",
+      "description": "watermelon juice",
+      "thumbnail": "https://i2.wp.com/www.rachaelburgess.com/wp-content/uploads/2018/07/watermelon-juice-recipe_0173.jpg"
+    },
+    {
+      "id": "71b4",
+      "category": "Bread",
+      "resturant": "Little-Twist",
+      "name": "Aloo-Paratha",
+      "price": "150",
+      "rating": "5",
+      "quantity": "2",
+      "description": "aloo-paratha",
+      "thumbnail": "https://th.bing.com/th/id/OIP.IWm9rTKEUQsVoE2tpORnDwHaKA?rs=1&pid=ImgDetMain"
+    }
+  ],
+  "CART": [
+    {
+      "productId": "c2aa",
+      "name": "Biryani",
+      "price": "200",
+      "thumbnail": "https://www.thespruceeats.com/thmb/SalyKjzBU-K1Bv-FTFWnbd6ckjY=/2121x1414/filters:fill(auto,1)/GettyImages-639704020-5c4a63ecc9e77c00017bfebf.jpg",
+      "quantity": 1,
+      "id": "Xwzp4hC4o6o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

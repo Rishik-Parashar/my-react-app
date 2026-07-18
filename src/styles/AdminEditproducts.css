@@ -1,0 +1,22 @@
+.reviewitem{
+    height: 100v;
+    width: 100v;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    font-family: cursive;
+}
+.reviewitem label{
+    margin: 10px 20px;
+
+}
+.reviewitem form{
+    margin: 10px 20px;
+    background-color: rgb(231, 107, 107);
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.reviewitem button{
+    transform: translate(200px);
+}
